@@ -1,0 +1,25 @@
+2025-11-01 16:07:24,903 - root - INFO - Logging initialized
+2025-11-01 16:07:24,903 - root - INFO - Log level: INFO
+2025-11-01 16:07:24,904 - root - INFO - Log file: logs/app.log
+2025-11-01 16:07:24,904 - root - INFO - Application starting...
+2025-11-01 16:07:24,904 - root - INFO - Python version: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+2025-11-01 16:07:24,904 - root - INFO - Platform: win32
+2025-11-01 16:07:25,011 - db.database - INFO - Database initialized: data/fingerprints.db
+2025-11-01 16:07:25,025 - root - INFO - Launching GUI...
+2025-11-01 16:07:26,065 - db.database - INFO - Database initialized: data/fingerprints.db
+2025-11-01 16:07:26,065 - gui.main_window - INFO - Database connected
+2025-11-01 16:07:26,066 - core.preprocessor - INFO - ImagePreprocessor initialized: size=(512, 512), grayscale=True
+2025-11-01 16:07:26,067 - core.hasher - INFO - ImageHasher initialized with hash_size=8
+2025-11-01 16:07:26,067 - core.matcher - INFO - ImageMatcher initialized: threshold=10, weights={'phash': 0.5, 'dhash': 0.3, 'whash': 0.2}
+2025-11-01 16:07:26,068 - gui.main_window - INFO - Core components initialized
+2025-11-01 16:07:26,148 - gui.database_tab - INFO - Database refreshed: 0 entries
+2025-11-01 16:07:26,148 - gui.database_tab - INFO - Database tab initialized
+2025-11-01 16:07:26,167 - gui.search_tab - INFO - Search tab initialized
+2025-11-01 16:07:26,167 - gui.main_window - INFO - Main layout created
+2025-11-01 16:07:26,172 - gui.main_window - INFO - Main window initialized
+2025-11-01 16:07:26,280 - root - INFO - GUI initialized successfully
+2025-11-01 16:07:38,905 - core.preprocessor - INFO - Image preprocessed successfully: C:/Users/DELL/Downloads/WhatsApp Image 2025-10-31 at 9.24.32 PM.jpeg
+2025-11-01 16:07:40,367 - core.hasher - INFO - Successfully computed hashes for: C:/Users/DELL/Downloads/WhatsApp Image 2025-10-31 at 9.24.32 PM.jpeg
+2025-11-01 16:07:40,368 - core.hasher - INFO - Computed hashes with metadata for: C:/Users/DELL/Downloads/WhatsApp Image 2025-10-31 at 9.24.32 PM.jpeg
+2025-11-01 16:07:40,395 - db.database - INFO - Fingerprint added: ID=1, file=WhatsApp Image 2025-10-31 at 9.24.32 PM.jpeg
+2025-11-01 16:07:40,403 - gui.database_tab - INFO - Database refreshed: 1 entries
